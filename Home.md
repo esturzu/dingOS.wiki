@@ -1,0 +1,78 @@
+# **DingOS**
+
+![image](https://github.com/user-attachments/assets/20aad4ff-814b-4a0b-845a-4fb2001c47d4)
+
+We are using a microkernel design, emulating Linux, and will be binary compatible.
+
+It will be programmed in Rust and C, use ARM64 architecture, and will be distributed in nature. We will run it on a Raspberry Pi 4B.
+
+We will write our documentation and have more detailed plans in Notion, use GitHub, and create regular educational Substack blogs.
+
+Ultimately we hope to be able to run in increasing difficulty of implementation: Networked Doom, Minecraft, and Chromium. We would also like to attempt to fork to a different team’s OS.
+
+### Jan 26th - Feb 8th: Check Point 1
+The Kernel
+
+* Bootloader
+* UART
+* SMD
+* Generic Interrupt Controller
+* Block Descriptor Table
+* Basic Kernel
+* Malloc (bump allocator for now)
+* Scheduler (just a queue)
+* IPC (within registers)
+* Atomics
+* non blocking queue
+* HashMap
+* ATA (Drives)
+* Interrupts
+* Keyboard inputs
+* Enable VGA for graphics
+
+
+### Feb 9th - Feb 22nd: Check Point 2
+The User Space
+
+* VMM
+* User/Kernel RWX
+* File System (Ext4)
+* Working system without journaling
+* Start Standard Library
+* Networking
+* IOPIC
+* Better Scheduler
+* Basic SysCalls
+
+### Feb 23rd - Mar 8th: Check Point 3
+
+The things that live in user space
+
+* Raft
+* Distributed fork
+* Finish File Systems
+* DMA
+* Permissions
+* IPC (moving pages)
+
+### Mar 9th - Mar 23rd: Check Point 4
+* General Performance
+* Paging out
+* TLB Shootdowns
+* USB
+* Audio
+* Refine Graphics
+* Finish Shell
+* Start working on attacking other teams and our own security
+
+### Mar 24th - Apr 7th: Check Point 5
+* Fork to DIfferent OS
+* More HCI
+* Finish Doom
+* Minecraft
+* Implement Java
+
+### Apr 8th - Apr 22nd: Check Point 6
+
+* Implement Chromium
+
