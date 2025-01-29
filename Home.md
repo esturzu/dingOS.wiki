@@ -1,14 +1,16 @@
 # **DingOS**
 
-![image](https://github.com/user-attachments/assets/20aad4ff-814b-4a0b-845a-4fb2001c47d4)
+We are using a microkernel design that will emulate Linux. Our system will be event driven and binary compatible. 
 
-We are using a microkernel design, emulating Linux, and will be binary compatible.
-
-It will be programmed in Rust and C, use ARM64 architecture, and will be distributed in nature. We will run it on a Raspberry Pi 4B.
+It is being programmed in C++, use ARM64 architecture, and will be distributed in nature. We will run it on a Raspberry Pi 3B. We will have access to two.
 
 We will write our documentation and have more detailed plans in Notion, use GitHub, and create regular educational Substack blogs.
 
 Ultimately we hope to be able to run in increasing difficulty of implementation: Networked Doom, Minecraft, and Chromium. We would also like to attempt to fork to a different team’s OS.
+
+Our mascot is of course a Dingo named Dina:
+
+<img width="200" alt="Screen_Shot_2025-01-27_at_1 13 56_PM" src="https://github.com/user-attachments/assets/e433e6dd-74ff-46cb-8abf-7bd60e63c273" />
 
 ### Jan 26th - Feb 8th: Check Point 1
 The Kernel
@@ -23,7 +25,7 @@ The Kernel
 * Scheduler (just a queue)
 * IPC (within registers)
 * Atomics
-* non blocking queue
+* non locking queue
 * HashMap
 * ATA (Drives)
 * Interrupts
