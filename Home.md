@@ -12,7 +12,7 @@ Our mascot is of course a Dingo named Dina:
 
 <img width="200" alt="Screen_Shot_2025-01-27_at_1 13 56_PM" src="https://github.com/user-attachments/assets/e433e6dd-74ff-46cb-8abf-7bd60e63c273" />
 
-### Jan 26th - Feb 8th: Check Point 1
+### Jan 26th - Feb 8th: [Check Point 1](https://github.com/esturzu/dingOS/issues?q=is%3Aissue%20state%3Aopen%20milestone%3A%22Checkpoint%201%22)
 The Kernel
 
 * Bootloader
