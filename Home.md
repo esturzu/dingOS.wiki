@@ -8,6 +8,8 @@ We will write our documentation and have more detailed plans in Notion, use GitH
 
 Ultimately we hope to be able to run in increasing difficulty of implementation: Networked Doom, Minecraft, and Chromium. We would also like to attempt to fork to a different team’s OS.
 
+The testing framework will at first be unit tests set up in a similar style to the 439 assignments (work in progres on the add-test-dir branch). We have to more research on what failure models are feasible for us to implement, but there will be some level of fault tolerance.
+
 Our mascot is of course a Dingo named Dina:
 
 <img width="200" alt="Screen_Shot_2025-01-27_at_1 13 56_PM" src="https://github.com/user-attachments/assets/e433e6dd-74ff-46cb-8abf-7bd60e63c273" />
