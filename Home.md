@@ -33,7 +33,7 @@ The Kernel
 * Enable VGA for graphics
 
 
-### Feb 9th - Feb 22nd: Check Point 2
+### Feb 9th - Feb 22nd: [Check Point 2](https://github.com/esturzu/dingOS/milestone/2)
 The User Space
 
 * VMM
@@ -46,7 +46,7 @@ The User Space
 * Better Scheduler
 * Basic SysCalls
 
-### Feb 23rd - Mar 8th: Check Point 3
+### Feb 23rd - Mar 8th: [Check Point 3](https://github.com/esturzu/dingOS/milestone/3)
 
 The things that live in user space
 
@@ -57,7 +57,7 @@ The things that live in user space
 * Permissions
 * IPC (moving pages)
 
-### Mar 9th - Mar 23rd: Check Point 4
+### Mar 9th - Mar 23rd: [Check Point 4](https://github.com/esturzu/dingOS/milestone/4)
 * General Performance
 * Paging out
 * TLB Shootdowns
@@ -67,14 +67,14 @@ The things that live in user space
 * Finish Shell
 * Start working on attacking other teams and our own security
 
-### Mar 24th - Apr 7th: Check Point 5
+### Mar 24th - Apr 7th: [Check Point 5](https://github.com/esturzu/dingOS/milestone/5)
 * Fork to DIfferent OS
 * More HCI
 * Finish Doom
 * Minecraft
 * Implement Java
 
-### Apr 8th - Apr 22nd: Check Point 6
+### Apr 8th - Apr 22nd: [Check Point 6](https://github.com/esturzu/dingOS/milestone/6)
 
 * Implement Chromium
 
