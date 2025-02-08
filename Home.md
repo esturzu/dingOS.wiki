@@ -1,14 +1,14 @@
 # **DingOS**
 
-We are using a microkernel design that will emulate Linux. Our system will be event driven and binary compatible. 
+We are using a microkernel design that will emulate Linux. Our system will be event-driven and binary-compatible. 
 
-It is being programmed in C++, use ARM64 architecture, and will be distributed in nature. We will run it on a Raspberry Pi 3B. We will have access to two.
+It is being programmed in C++, uses ARM64 architecture, and will be distributed in nature. We will run it on a Raspberry Pi 3B. We will have access to two.
 
 We will write our documentation and have more detailed plans in Notion, use GitHub, and create regular educational Substack blogs.
 
-Ultimately we hope to be able to run in increasing difficulty of implementation: Networked Doom, Minecraft, and Chromium. We would also like to attempt to fork to a different team’s OS.
+Ultimately, we hope to run the following applications, in increasing difficulty of implementation: Networked Doom, Minecraft, and Chromium. We would also like to attempt to fork to a different team’s OS.
 
-The testing framework will at first be unit tests set up in a similar style to the 439 assignments (work in progres on the add-test-dir branch). We have to more research on what failure models are feasible for us to implement, but there will be some level of fault tolerance.
+The testing framework will first be unit tests set up in a similar style to the 439 assignments (work in progress on the add-test-dir branch). We have to do more research on what failure modes are feasible for us to implement, but there will be some level of fault tolerance.
 
 Our mascot is of course a Dingo named Dina:
 
@@ -24,15 +24,15 @@ The Kernel
 * Block Descriptor Table
 * Basic Kernel
 * Malloc (bump allocator for now)
-* Scheduler (just a queue)
+* Scheduler (just a queue for now)
 * IPC (within registers)
 * Atomics
-* non locking queue
+* Lockless Queue
 * HashMap
 * ATA (Drives)
 * Interrupts
 * Keyboard inputs
-* Enable VGA for graphics
+* Enable VGA (for graphics)
 
 
 ### Feb 9th - Feb 22nd: [Check Point 2](https://github.com/esturzu/dingOS/milestone/2)
@@ -49,7 +49,6 @@ The User Space
 * Basic SysCalls
 
 ### Feb 23rd - Mar 8th: [Check Point 3](https://github.com/esturzu/dingOS/milestone/3)
-
 The things that live in user space
 
 * Raft
@@ -60,7 +59,8 @@ The things that live in user space
 * IPC (moving pages)
 
 ### Mar 9th - Mar 23rd: [Check Point 4](https://github.com/esturzu/dingOS/milestone/4)
-* General Performance
+General Performance
+
 * Paging out
 * TLB Shootdowns
 * USB
@@ -70,6 +70,8 @@ The things that live in user space
 * Start working on attacking other teams and our own security
 
 ### Mar 24th - Apr 7th: [Check Point 5](https://github.com/esturzu/dingOS/milestone/5)
+Wrapping up
+
 * Fork to DIfferent OS
 * More HCI
 * Finish Doom
@@ -77,6 +79,7 @@ The things that live in user space
 * Implement Java
 
 ### Apr 8th - Apr 22nd: [Check Point 6](https://github.com/esturzu/dingOS/milestone/6)
+Chromium
 
 * Implement Chromium
 
