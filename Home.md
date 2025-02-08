@@ -14,8 +14,10 @@ Our mascot is of course a Dingo named Dina:
 
 <img width="200" alt="Screen_Shot_2025-01-27_at_1 13 56_PM" src="https://github.com/user-attachments/assets/e433e6dd-74ff-46cb-8abf-7bd60e63c273" />
 
-### Jan 26th - Feb 8th: [Check Point 1](https://github.com/esturzu/dingOS/milestone/1)
-The Kernel
+## Milestones
+
+### Jan 26th - Feb 8th: [Checkpoint 1](https://github.com/esturzu/dingOS/milestone/1)
+**The Kernel**
 
 * Bootloader
 * UART
@@ -35,8 +37,8 @@ The Kernel
 * Enable VGA (for graphics)
 
 
-### Feb 9th - Feb 22nd: [Check Point 2](https://github.com/esturzu/dingOS/milestone/2)
-The User Space
+### Feb 9th - Feb 22nd: [Checkpoint 2](https://github.com/esturzu/dingOS/milestone/2)
+**User Space**
 
 * VMM
 * User/Kernel RWX
@@ -48,8 +50,8 @@ The User Space
 * Better Scheduler
 * Basic SysCalls
 
-### Feb 23rd - Mar 8th: [Check Point 3](https://github.com/esturzu/dingOS/milestone/3)
-The things that live in user space
+### Feb 23rd - Mar 8th: [Checkpoint 3](https://github.com/esturzu/dingOS/milestone/3)
+**The things that live in user space**
 
 * Raft
 * Distributed fork
@@ -58,8 +60,8 @@ The things that live in user space
 * Permissions
 * IPC (moving pages)
 
-### Mar 9th - Mar 23rd: [Check Point 4](https://github.com/esturzu/dingOS/milestone/4)
-General Performance
+### Mar 9th - Mar 23rd: [Checkpoint 4](https://github.com/esturzu/dingOS/milestone/4)
+**General Performance**
 
 * Paging out
 * TLB Shootdowns
@@ -69,8 +71,8 @@ General Performance
 * Finish Shell
 * Start working on attacking other teams and our own security
 
-### Mar 24th - Apr 7th: [Check Point 5](https://github.com/esturzu/dingOS/milestone/5)
-Wrapping up
+### Mar 24th - Apr 7th: [Checkpoint 5](https://github.com/esturzu/dingOS/milestone/5)
+**Wrapping up**
 
 * Fork to DIfferent OS
 * More HCI
@@ -78,8 +80,20 @@ Wrapping up
 * Minecraft
 * Implement Java
 
-### Apr 8th - Apr 22nd: [Check Point 6](https://github.com/esturzu/dingOS/milestone/6)
-Chromium
+### Apr 8th - Apr 22nd: [Checkpoint 6](https://github.com/esturzu/dingOS/milestone/6)
+**Chromium**
 
 * Implement Chromium
 
+## Team Structure
+As of right now, we don't have a fixed assignment of responsibilities to each group member. For each milestone, each group member picks an area to work on, deciding factors include: strengths in a particular area, interests, and availability.
+
+Group Members:
+* Ecaterina Sturzu
+* Christopher Hill
+* Joshua Clark
+* Brayden Strong
+* Harsheni Siddharthan
+* Varsha Ravi
+* Yuvraj Sahu
+* Yifan Ma
