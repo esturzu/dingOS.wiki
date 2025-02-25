@@ -1,0 +1,1 @@
+A lot of reading of the manual culminated in the following:
